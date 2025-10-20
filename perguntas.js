@@ -48,7 +48,42 @@ criaCartao(
 
 criaCartao(
     'Sociologia',
-    'Oque são as casta?',
+    'Oque são as castas?',
     'Sistema hierárquico na India de divide povos e culturas'
 )
 
+criaCartao(
+    'Quimica',
+    'Qual a forma quimica do alcol?',
+    'C2H5OHL'
+)
+
+criaCartao(
+    'Fisica',
+    'Para que serve os joules?',
+    'Para energia, trabalho e quantidade de calor'
+)
+
+criaCartao(
+    'Biologia',
+    'Qual nome da primeira célula do corpo humano?',
+    'Zigoto'
+)
+
+criaCartao(
+    'Empreendedorismo',
+    'Qual dilema do prisioneiro?',
+    'É um problema da teoria dos jogos que ilustra a tensão entre o interesse individual e o benefício coletivo'
+)
+
+criaCartao(
+    'Projeto de vida',
+    'Oque é ser um líder?',
+    'É a pessoa que exerce influência sobre um grupo, guiando, dirigindo ou conduzindo as outras pessoas através de sua autoridade e poder'
+)
+
+criaCartao(
+    'BiologiaI',
+    'Quem é o pai da genética?',
+    'Gregor Mendel'
+)
